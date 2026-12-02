@@ -1,35 +1,33 @@
 {
-  "updated_at_iran": "2026-12-01 04:31:47",
-  "initial_configs": 40938,
-  "invalid_removed": 4085,
-  "fake_removed": 319,
-  "telegram_configs": 487,
-  "after_dedup": 11101,
-  "removed_duplicates": 25433,
-  "geoip_known": 2532,
-  "geoip_unknown": 8565,
+  "updated_at_iran": "2026-12-02 04:41:46",
+  "initial_configs": 40228,
+  "invalid_removed": 3845,
+  "fake_removed": 302,
+  "telegram_configs": 488,
+  "after_dedup": 11174,
+  "removed_duplicates": 24907,
+  "geoip_known": 2086,
+  "geoip_unknown": 9084,
   "outputs": {
     "vless": 1000,
     "vmess": 1000,
     "trojan": 1000,
     "ss": 1000,
     "hiddify": 200,
-    "all": 10255
+    "all": 10322
   },
   "hiddify_country_distribution": {
-    "DE": 4,
-    "NL": 4,
-    "FR": 4,
-    "TR": 4,
-    "AE": 4,
-    "US": 4,
-    "GB": 4,
-    "FI": 4,
-    "SE": 4,
-    "CH": 4,
-    "AT": 4,
-    "CA": 4,
-    "PL": 4,
+    "DE": 5,
+    "NL": 5,
+    "FR": 5,
+    "TR": 5,
+    "US": 5,
+    "GB": 5,
+    "FI": 5,
+    "SE": 5,
+    "CH": 5,
+    "CA": 5,
+    "PL": 5,
     "SG": 4,
     "AU": 4,
     "RO": 4,
@@ -39,118 +37,114 @@
     "IT": 4,
     "LU": 4,
     "RU": 4,
-    "SC": 4,
     "RS": 4,
     "EE": 4,
     "BG": 4,
     "MD": 4,
     "ES": 4,
-    "LV": 4,
-    "BZ": 4,
+    "IN": 4,
     "LT": 4,
     "NO": 4,
-    "IN": 4,
+    "SC": 4,
     "BY": 4,
     "CY": 4,
     "KZ": 4,
-    "KR": 4,
     "BE": 4,
     "CZ": 4,
+    "BZ": 4,
+    "??": 4,
+    "AE": 3,
+    "AT": 3,
     "DK": 3,
+    "LV": 3,
+    "TW": 3,
+    "MY": 3,
     "NZ": 3,
     "PS": 3,
-    "CR": 3,
-    "MY": 3,
-    "ZA": 3,
-    "IE": 3,
-    "??": 3,
     "VN": 2,
+    "KR": 2,
     "SK": 2,
+    "BR": 2,
     "GR": 2,
-    "ID": 2,
     "CN": 1,
     "CW": 1,
+    "IM": 1,
     "IL": 1,
     "UZ": 1,
     "MK": 1,
     "MT": 1,
     "AM": 1,
-    "BR": 1,
     "MX": 1,
     "PH": 1,
-    "SI": 1,
-    "HU": 1
+    "SI": 1
   },
   "country_distribution": {
-    "??": 8565,
-    "US": 729,
-    "DE": 438,
-    "NL": 212,
-    "RU": 173,
-    "IR": 107,
-    "FI": 86,
-    "TR": 82,
-    "GB": 77,
-    "FR": 73,
-    "PL": 66,
-    "SE": 58,
-    "HK": 35,
-    "SG": 30,
-    "EE": 30,
+    "??": 9084,
+    "US": 655,
+    "DE": 350,
+    "NL": 188,
+    "RU": 154,
+    "IR": 90,
+    "FI": 81,
+    "TR": 63,
+    "FR": 60,
+    "SE": 56,
+    "GB": 49,
+    "PL": 48,
     "BG": 29,
-    "JP": 23,
-    "CA": 20,
-    "ES": 18,
-    "CH": 16,
-    "IT": 14,
-    "KR": 14,
-    "IN": 13,
-    "AU": 11,
-    "SC": 11,
-    "CN": 11,
-    "RO": 10,
-    "KZ": 10,
-    "IE": 10,
-    "NO": 9,
-    "CZ": 9,
-    "LV": 8,
+    "EE": 27,
+    "SG": 19,
+    "IN": 15,
+    "ES": 14,
+    "JP": 13,
+    "HK": 13,
+    "CH": 12,
+    "IT": 12,
+    "CA": 8,
+    "SC": 8,
     "BY": 8,
-    "AE": 7,
-    "AT": 6,
+    "KZ": 8,
+    "CZ": 8,
+    "AU": 7,
     "RS": 6,
-    "BZ": 6,
-    "ZA": 6,
     "LU": 5,
-    "MD": 5,
+    "RO": 5,
     "LT": 5,
+    "NO": 5,
     "CY": 5,
     "BE": 5,
-    "NZ": 4,
-    "MY": 4,
+    "BZ": 5,
+    "MD": 4,
+    "AT": 3,
     "DK": 3,
+    "LV": 3,
+    "TW": 3,
+    "AE": 3,
+    "MY": 3,
+    "NZ": 3,
     "PS": 3,
-    "CR": 3,
+    "CN": 2,
     "VN": 2,
+    "KR": 2,
     "SK": 2,
+    "BR": 2,
     "GR": 2,
-    "ID": 2,
     "CW": 1,
+    "IM": 1,
     "IL": 1,
     "UZ": 1,
     "MK": 1,
     "MT": 1,
     "AM": 1,
-    "BR": 1,
     "MX": 1,
     "PH": 1,
-    "SI": 1,
-    "HU": 1
+    "SI": 1
   },
   "source_distribution": {
-    "vless": 4568,
-    "vmess": 3653,
-    "ss": 1584,
-    "trojan": 1026,
+    "vless": 4591,
+    "vmess": 3667,
+    "ss": 1658,
+    "trojan": 988,
     "@v2ray_configs": 195,
     "@FreeV2rayConfig": 32,
     "@vpnowl": 20,
@@ -161,154 +155,154 @@
   },
   "latency_summary_ms": {
     "US": {
-      "avg": 125.3,
-      "min": 14.6,
-      "max": 608.0,
-      "samples": 68
+      "avg": 64.7,
+      "min": 15.9,
+      "max": 424.3,
+      "samples": 64
     },
     "NL": {
-      "avg": 512.4,
-      "min": 313.7,
-      "max": 2278.3,
-      "samples": 15
-    },
-    "LU": {
-      "avg": 96.8,
-      "min": 16.7,
-      "max": 269.8,
-      "samples": 4
-    },
-    "??": {
-      "avg": 317.9,
-      "min": 20.5,
-      "max": 954.9,
-      "samples": 45
-    },
-    "DE": {
-      "avg": 477.7,
-      "min": 334.6,
-      "max": 863.1,
+      "avg": 406.4,
+      "min": 269.8,
+      "max": 1379.4,
       "samples": 13
     },
-    "FI": {
-      "avg": 574.6,
-      "min": 402.2,
-      "max": 907.2,
-      "samples": 4
+    "DE": {
+      "avg": 378.7,
+      "min": 292.0,
+      "max": 561.6,
+      "samples": 14
     },
-    "FR": {
-      "avg": 406.7,
-      "min": 324.4,
-      "max": 489.0,
-      "samples": 2
+    "??": {
+      "avg": 431.2,
+      "min": 18.7,
+      "max": 3140.4,
+      "samples": 52
     },
-    "GB": {
-      "avg": 338.1,
-      "min": 326.0,
-      "max": 363.2,
+    "LU": {
+      "avg": 99.4,
+      "min": 23.0,
+      "max": 287.0,
       "samples": 5
     },
-    "RU": {
-      "avg": 517.8,
-      "min": 318.7,
-      "max": 1308.2,
-      "samples": 16
+    "GB": {
+      "avg": 323.1,
+      "min": 292.5,
+      "max": 363.3,
+      "samples": 5
     },
-    "RO": {
-      "avg": 532.9,
-      "min": 532.9,
-      "max": 532.9,
+    "FR": {
+      "avg": 356.7,
+      "min": 298.5,
+      "max": 414.9,
+      "samples": 2
+    },
+    "FI": {
+      "avg": 489.2,
+      "min": 445.0,
+      "max": 533.5,
+      "samples": 2
+    },
+    "PL": {
+      "avg": 335.8,
+      "min": 335.8,
+      "max": 335.8,
       "samples": 1
+    },
+    "RU": {
+      "avg": 463.3,
+      "min": 268.8,
+      "max": 913.7,
+      "samples": 14
     },
     "IR": {
-      "avg": 3271.0,
-      "min": 528.0,
-      "max": 30763.7,
-      "samples": 12
-    },
-    "SC": {
-      "avg": 401.7,
-      "min": 401.7,
-      "max": 401.7,
-      "samples": 1
+      "avg": 3699.3,
+      "min": 476.1,
+      "max": 30690.1,
+      "samples": 10
     },
     "RS": {
-      "avg": 797.9,
-      "min": 407.5,
-      "max": 2314.2,
+      "avg": 395.1,
+      "min": 369.7,
+      "max": 412.6,
       "samples": 5
     },
     "EE": {
-      "avg": 580.8,
-      "min": 419.2,
-      "max": 669.0,
+      "avg": 499.5,
+      "min": 385.9,
+      "max": 590.7,
       "samples": 3
     },
     "BG": {
-      "avg": 449.2,
-      "min": 440.5,
-      "max": 458.0,
+      "avg": 415.1,
+      "min": 390.0,
+      "max": 450.9,
       "samples": 3
     },
-    "JP": {
-      "avg": 462.0,
-      "min": 462.0,
-      "max": 462.0,
+    "MD": {
+      "avg": 478.3,
+      "min": 478.3,
+      "max": 478.3,
       "samples": 1
     },
-    "MD": {
-      "avg": 486.3,
-      "min": 486.3,
-      "max": 486.3,
+    "JP": {
+      "avg": 505.9,
+      "min": 505.9,
+      "max": 505.9,
       "samples": 1
     },
     "KZ": {
-      "avg": 687.1,
-      "min": 687.1,
-      "max": 687.1,
+      "avg": 652.5,
+      "min": 554.0,
+      "max": 751.1,
+      "samples": 2
+    },
+    "RO": {
+      "avg": 855.2,
+      "min": 855.2,
+      "max": 855.2,
       "samples": 1
     }
   },
   "top10_fastest_countries": [
     [
-      "LU",
-      96.8
-    ],
-    [
       "US",
-      125.3
+      64.7
     ],
     [
-      "??",
-      317.9
+      "LU",
+      99.4
     ],
     [
       "GB",
-      338.1
+      323.1
     ],
     [
-      "SC",
-      401.7
+      "PL",
+      335.8
     ],
     [
       "FR",
-      406.7
-    ],
-    [
-      "BG",
-      449.2
-    ],
-    [
-      "JP",
-      462.0
+      356.7
     ],
     [
       "DE",
-      477.7
+      378.7
     ],
     [
-      "MD",
-      486.3
+      "RS",
+      395.1
+    ],
+    [
+      "NL",
+      406.4
+    ],
+    [
+      "BG",
+      415.1
+    ],
+    [
+      "??",
+      431.2
     ]
   ]
 }
