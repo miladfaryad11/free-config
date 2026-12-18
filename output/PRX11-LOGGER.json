@@ -1,27 +1,26 @@
 {
-  "updated_at_iran": "2026-12-18 21:05:30",
-  "initial_configs": 42449,
-  "invalid_removed": 4887,
-  "fake_removed": 243,
+  "updated_at_iran": "2026-12-19 01:06:22",
+  "initial_configs": 42278,
+  "invalid_removed": 4878,
+  "fake_removed": 249,
   "telegram_configs": 479,
-  "after_dedup": 12325,
-  "removed_duplicates": 24994,
-  "geoip_known": 2177,
-  "geoip_unknown": 10144,
+  "after_dedup": 12244,
+  "removed_duplicates": 24907,
+  "geoip_known": 2180,
+  "geoip_unknown": 10060,
   "outputs": {
     "vless": 1000,
     "vmess": 1000,
     "trojan": 1000,
     "ss": 1000,
     "hiddify": 200,
-    "all": 11316
+    "all": 11185
   },
   "hiddify_country_distribution": {
     "DE": 4,
     "NL": 4,
     "FR": 4,
     "TR": 4,
-    "AE": 4,
     "US": 4,
     "GB": 4,
     "FI": 4,
@@ -53,107 +52,107 @@
     "KZ": 4,
     "BE": 4,
     "BZ": 4,
-    "TJ": 3,
+    "CZ": 4,
+    "SI": 4,
+    "UA": 4,
+    "AE": 3,
     "GE": 3,
-    "CZ": 3,
-    "SI": 3,
     "DK": 3,
-    "IE": 3,
-    "UA": 3,
-    "GR": 3,
+    "NZ": 3,
     "??": 3,
-    "AL": 2,
     "HR": 2,
-    "KR": 2,
     "BY": 2,
     "MY": 2,
     "IL": 2,
-    "NZ": 2,
     "ZA": 2,
     "IS": 2,
     "SK": 2,
+    "TJ": 2,
+    "GR": 2,
+    "AL": 2,
+    "VN": 2,
+    "TW": 2,
     "CW": 1,
     "IM": 1,
+    "IE": 1,
     "TM": 1,
     "HU": 1,
     "UZ": 1,
     "MK": 1,
     "BR": 1,
-    "TH": 1,
-    "AQ": 1
+    "KR": 1
   },
   "country_distribution": {
-    "??": 10144,
-    "US": 637,
-    "DE": 345,
-    "NL": 217,
-    "RU": 138,
-    "IR": 138,
-    "FI": 77,
-    "TR": 65,
-    "FR": 62,
-    "SE": 54,
-    "PL": 54,
-    "GB": 53,
-    "BG": 22,
-    "CH": 20,
-    "SC": 20,
+    "??": 10060,
+    "US": 626,
+    "DE": 344,
+    "NL": 220,
+    "IR": 145,
+    "RU": 143,
+    "FI": 79,
+    "TR": 60,
+    "FR": 58,
+    "SE": 56,
+    "PL": 53,
+    "GB": 49,
+    "JP": 28,
+    "BG": 25,
+    "CH": 24,
+    "SC": 19,
     "EE": 19,
-    "JP": 18,
-    "IT": 18,
-    "SG": 15,
-    "IN": 15,
-    "BE": 15,
-    "CA": 14,
-    "LT": 12,
-    "ES": 10,
-    "HK": 9,
+    "SG": 18,
+    "CA": 17,
+    "IN": 17,
+    "IT": 15,
+    "BE": 13,
+    "HK": 12,
+    "LT": 11,
+    "ES": 9,
     "AU": 8,
-    "RS": 7,
     "BZ": 7,
-    "CZ": 7,
-    "UA": 7,
+    "AT": 6,
+    "RS": 6,
     "KZ": 6,
-    "AT": 5,
+    "CZ": 6,
     "LV": 5,
-    "MD": 5,
     "NO": 5,
     "SI": 5,
+    "UA": 5,
     "RO": 4,
+    "MD": 4,
     "LU": 4,
     "CY": 4,
-    "DK": 4,
-    "AE": 4,
-    "TJ": 3,
     "GE": 3,
-    "IE": 3,
-    "GR": 3,
-    "AL": 2,
+    "DK": 3,
+    "NZ": 3,
+    "AE": 3,
     "HR": 2,
-    "KR": 2,
     "BY": 2,
     "MY": 2,
     "IL": 2,
-    "NZ": 2,
     "ZA": 2,
     "IS": 2,
     "SK": 2,
-    "CN": 2,
+    "TJ": 2,
+    "GR": 2,
+    "AL": 2,
+    "VN": 2,
+    "TW": 2,
     "CW": 1,
     "IM": 1,
+    "IE": 1,
     "TM": 1,
     "HU": 1,
     "UZ": 1,
     "MK": 1,
     "BR": 1,
-    "TH": 1,
-    "AQ": 1
+    "KR": 1
   },
   "source_distribution": {
-    "vless": 4585,
-    "vmess": 4542,
-    "ss": 1809,
-    "trojan": 1120,
+    "vmess": 4546,
+    "vless": 4473,
+    "ss": 1794,
+    "trojan": 1162,
     "@v2ray_configs": 195,
     "@FreeV2rayConfig": 32,
     "@vpnowl": 19,
@@ -163,197 +162,191 @@
     "@v2ray_ng": 1
   },
   "latency_summary_ms": {
-    "DE": {
-      "avg": 424.5,
-      "min": 39.2,
-      "max": 794.2,
-      "samples": 13
-    },
     "US": {
-      "avg": 154.6,
-      "min": 16.2,
-      "max": 864.3,
-      "samples": 67
+      "avg": 170.7,
+      "min": 26.9,
+      "max": 821.1,
+      "samples": 71
     },
     "NL": {
-      "avg": 717.5,
-      "min": 261.8,
-      "max": 4380.1,
+      "avg": 436.2,
+      "min": 270.8,
+      "max": 1060.3,
       "samples": 18
     },
-    "RO": {
-      "avg": 189.9,
-      "min": 164.8,
-      "max": 213.2,
-      "samples": 3
-    },
     "CA": {
-      "avg": 236.2,
-      "min": 236.2,
-      "max": 236.2,
+      "avg": 233.6,
+      "min": 233.6,
+      "max": 233.6,
       "samples": 1
     },
+    "DE": {
+      "avg": 507.3,
+      "min": 315.9,
+      "max": 998.8,
+      "samples": 11
+    },
     "??": {
-      "avg": 301.4,
-      "min": 17.2,
-      "max": 3114.1,
-      "samples": 51
+      "avg": 206.4,
+      "min": 26.5,
+      "max": 1605.4,
+      "samples": 48
     },
-    "RU": {
-      "avg": 507.2,
-      "min": 39.2,
-      "max": 1000.6,
-      "samples": 8
+    "CH": {
+      "avg": 386.9,
+      "min": 305.6,
+      "max": 468.1,
+      "samples": 2
     },
-    "SE": {
-      "avg": 537.7,
-      "min": 316.8,
-      "max": 941.8,
+    "RO": {
+      "avg": 228.7,
+      "min": 213.6,
+      "max": 248.6,
       "samples": 3
     },
     "FI": {
-      "avg": 870.9,
-      "min": 352.3,
-      "max": 2715.3,
-      "samples": 9
+      "avg": 566.3,
+      "min": 368.4,
+      "max": 1096.6,
+      "samples": 7
     },
     "GB": {
-      "avg": 469.1,
-      "min": 257.1,
-      "max": 1193.2,
+      "avg": 436.6,
+      "min": 276.4,
+      "max": 960.6,
       "samples": 5
     },
-    "CH": {
-      "avg": 332.9,
-      "min": 325.7,
-      "max": 340.2,
-      "samples": 2
-    },
     "FR": {
-      "avg": 320.7,
-      "min": 271.7,
-      "max": 391.2,
+      "avg": 315.1,
+      "min": 281.3,
+      "max": 373.8,
       "samples": 3
+    },
+    "SE": {
+      "avg": 702.5,
+      "min": 348.8,
+      "max": 1287.2,
+      "samples": 3
+    },
+    "RU": {
+      "avg": 435.6,
+      "min": 141.5,
+      "max": 790.9,
+      "samples": 10
     },
     "SC": {
-      "avg": 193.0,
-      "min": 122.6,
-      "max": 263.4,
-      "samples": 2
+      "avg": 144.0,
+      "min": 144.0,
+      "max": 144.0,
+      "samples": 1
     },
     "PL": {
-      "avg": 1412.8,
-      "min": 414.7,
-      "max": 2853.8,
+      "avg": 819.3,
+      "min": 348.4,
+      "max": 1517.3,
       "samples": 3
     },
+    "IR": {
+      "avg": 3165.8,
+      "min": 410.8,
+      "max": 30654.7,
+      "samples": 13
+    },
     "TR": {
-      "avg": 740.8,
-      "min": 425.0,
-      "max": 1524.5,
+      "avg": 892.4,
+      "min": 447.5,
+      "max": 2376.2,
       "samples": 6
     },
     "RS": {
-      "avg": 371.1,
-      "min": 342.8,
-      "max": 410.2,
+      "avg": 389.8,
+      "min": 361.1,
+      "max": 411.0,
       "samples": 5
     },
     "LT": {
-      "avg": 383.8,
-      "min": 383.8,
-      "max": 383.8,
+      "avg": 389.2,
+      "min": 389.2,
+      "max": 389.2,
       "samples": 1
-    },
-    "IR": {
-      "avg": 3404.7,
-      "min": 518.5,
-      "max": 30630.0,
-      "samples": 12
     },
     "BG": {
-      "avg": 439.6,
-      "min": 421.4,
-      "max": 449.5,
+      "avg": 438.7,
+      "min": 413.7,
+      "max": 497.5,
       "samples": 4
     },
-    "AL": {
-      "avg": 474.8,
-      "min": 474.8,
-      "max": 474.8,
-      "samples": 1
-    },
-    "TJ": {
-      "avg": 487.2,
-      "min": 487.2,
-      "max": 487.2,
-      "samples": 1
-    },
     "JP": {
-      "avg": 512.3,
-      "min": 512.3,
-      "max": 512.3,
+      "avg": 525.5,
+      "min": 525.5,
+      "max": 525.5,
+      "samples": 1
+    },
+    "AL": {
+      "avg": 546.8,
+      "min": 546.8,
+      "max": 546.8,
       "samples": 1
     },
     "IN": {
-      "avg": 623.0,
-      "min": 603.1,
-      "max": 643.0,
+      "avg": 614.5,
+      "min": 604.0,
+      "max": 625.0,
+      "samples": 2
+    },
+    "ES": {
+      "avg": 937.9,
+      "min": 932.2,
+      "max": 943.5,
       "samples": 2
     },
     "KZ": {
-      "avg": 612.1,
-      "min": 612.1,
-      "max": 612.1,
+      "avg": 2582.5,
+      "min": 2582.5,
+      "max": 2582.5,
       "samples": 1
-    },
-    "ES": {
-      "avg": 931.0,
-      "min": 902.6,
-      "max": 959.5,
-      "samples": 2
     }
   },
   "top10_fastest_countries": [
     [
-      "US",
-      154.6
-    ],
-    [
-      "RO",
-      189.9
-    ],
-    [
       "SC",
-      193.0
+      144.0
     ],
     [
-      "CA",
-      236.2
+      "US",
+      170.7
     ],
     [
       "??",
-      301.4
+      206.4
+    ],
+    [
+      "RO",
+      228.7
+    ],
+    [
+      "CA",
+      233.6
     ],
     [
       "FR",
-      320.7
+      315.1
     ],
     [
       "CH",
-      332.9
-    ],
-    [
-      "RS",
-      371.1
+      386.9
     ],
     [
       "LT",
-      383.8
+      389.2
     ],
     [
-      "DE",
-      424.5
+      "RS",
+      389.8
+    ],
+    [
+      "RU",
+      435.6
     ]
   ]
 }
